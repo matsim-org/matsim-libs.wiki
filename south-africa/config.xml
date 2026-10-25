@@ -1,0 +1,22 @@
+<config>
+    <algorithms>
+        <name>ml_ipf</name>
+    </algorithms>
+    <fileExtension>dat</fileExtension>
+    <separator>\t</separator>
+    <refSample>REF</refSample>
+    <controls>
+        <individual>
+            <control>IC</control>
+        </individual>
+        <group>
+            <control>GC</control>
+        </group>
+    </controls>
+    <fieldNames>
+        <groupId>HHNR</groupId>
+        <individualId>PNR</individualId>
+        <individualsPerGroup>HHS</individualsPerGroup>
+        <count>N</count>
+    </fieldNames>
+</config>
